@@ -1,0 +1,489 @@
+/* =====================================
+   METRO TICKET BOOKING MACHINE
+   style.css FINAL
+===================================== */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+
+
+body{
+
+    min-height:50pxvh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.45),
+    rgba(0,0,0,0.45)
+    ),
+    url("../image/railway.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    transition:.4s;
+
+}
+
+
+
+/* Navbar */
+.navbar{
+
+background:linear-gradient(90deg,#005bea,#00c6fb);
+
+padding:12px 30px;
+
+}
+
+.navbar-brand img{
+
+border:3px solid white;
+
+}
+
+.navbar-nav{
+
+gap:20px;
+
+}
+
+.navbar-nav .nav-link{
+
+color:white !important;
+
+font-size:17px;
+
+font-weight:600;
+
+}
+
+.navbar-nav .nav-link i{
+
+margin-right:8px;
+
+}
+
+.navbar-nav .nav-link:hover{
+
+background:white;
+
+color:#005bea !important;
+
+border-radius:8px;
+
+padding:8px 15px;
+
+transition:.3s;
+
+}
+
+#clock{
+
+    color:white;
+    font-weight:bold;
+
+}
+
+
+
+/* Progress */
+
+.progress{
+
+    height:8px;
+
+}
+
+
+.progress-bar{
+
+    transition:1s;
+
+}
+
+
+
+
+/* Container */
+
+.container{
+
+    max-width:1100px;
+
+}
+
+
+
+
+/* Cards */
+
+.card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.25);
+    color:white;
+    border-radius:20px;
+    padding:30px;
+    animation:slide .5s;
+}
+
+
+
+/* Welcome */
+
+#welcomeScreen{
+
+
+    min-height:500px;
+
+
+    background:
+
+
+    linear-gradient(
+    rgba(0,0,0,.35),
+    rgba(0,0,0,.35)
+    ),
+
+
+    url("../image/whsimg.webp");
+
+
+
+    background-size:cover;
+
+    background-position:center;
+
+
+
+    color:white;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+
+}
+
+
+
+#welcomeScreen h1{
+
+    font-size:42px;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+
+
+#welcomeScreen p{
+
+    font-size:20px;
+
+}
+
+
+
+/* Buttons */
+
+
+.btn{
+
+
+    border-radius:30px;
+
+    padding:12px 30px;
+
+    transition:.3s;
+
+
+}
+
+
+
+.btn:hover{
+
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+
+}
+
+
+
+
+
+/* Inputs */
+
+
+.form-control,
+.form-select{
+
+
+    padding:12px;
+
+    border-radius:12px;
+
+
+}
+
+
+
+.form-control:focus,
+.form-select:focus{
+
+
+    box-shadow:0 0 12px #00c6fb;
+
+
+}
+
+
+
+
+/* Headings */
+
+
+h2,
+h3,
+h4,
+h5{
+
+
+    color:#005bea;
+
+}
+
+
+
+
+/* Fare */
+
+
+#fare{
+
+
+    font-size:40px;
+
+    color:green;
+
+    font-weight:bold;
+
+
+}
+
+
+
+
+
+/* Ticket */
+
+
+#ticketDetails{
+
+
+    background:#f5f8ff;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    border:2px dashed #005bea;
+
+
+}
+
+
+
+#ticketDetails p{
+
+
+    font-size:18px;
+
+    margin:8px;
+
+
+}
+
+
+
+#qrcode{
+
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:20px;
+
+
+}
+
+
+
+
+
+/* History */
+
+
+table{
+
+
+    background:white;
+
+
+}
+
+
+thead{
+
+
+    background:#005bea;
+
+    color:white;
+
+
+}
+
+
+
+tbody tr:hover{
+
+
+    background:#eaf4ff;
+
+
+}
+
+
+
+
+
+/* Animation */
+
+
+@keyframes slide{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+/* Dark Mode */
+
+
+.dark{
+
+
+    background:#111;
+
+    color:white;
+
+}
+
+
+
+.dark .card{
+
+
+    background:#222;
+
+    color:white;
+
+}
+
+
+
+.dark .form-control,
+.dark .form-select{
+
+
+    background:#333;
+
+    color:white;
+
+
+}
+
+
+
+.dark h2,
+.dark h3,
+.dark h4,
+.dark h5{
+
+
+    color:#00c6ff;
+
+}
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:768px){
+
+
+#welcomeScreen h1{
+
+font-size:28px;
+
+}
+
+
+.btn{
+
+width:100%;
+
+}
+
+
+.card{
+
+padding:20px;
+
+}
+
+
+}

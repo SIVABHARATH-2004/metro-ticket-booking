@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Metro Payment</title>
+
+
+<link rel="stylesheet" href="../css/payment.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="payment-container">
+
+
+<h1>
+🚇 Hyderabad Metro Payment
+</h1>
+
+
+
+<h2 class="amount">
+Amount : ₹0
+</h2>
+
+
+
+
+
+<div class="payment-options">
+
+
+
+<div class="option active"
+onclick="changeQR('gpay',this)">
+
+
+<img src="../image/gpayqrscanner.jpeg">
+
+
+<p>
+Google Pay
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="option"
+onclick="changeQR('phonepe',this)">
+
+
+<img src="../image/phonepeqr.png">
+
+
+<p>
+PhonePe
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="option"
+onclick="changeQR('paytm',this)">
+
+
+<img src="../image/paytmqr.png">
+
+
+<p>
+Paytm
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="qr-box">
+
+
+<img id="qrImage"
+src="../image/gpayqrscanner.jpeg">
+
+
+</div>
+
+
+
+
+
+
+
+<button id="payBtn"
+onclick="payNow()">
+
+
+💳 Pay Now
+
+
+</button>
+
+
+
+
+</div>
+
+
+
+
+
+<script src="../js/payment.js"></script>
+
+
+</body>
+
+</html>

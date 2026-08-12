@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Metro Ticket</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../css/order.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Metro Ticket</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/order.css">
+</head>
+<link rel="stylesheet" href="../css/order.css">
+<body>
+
+<div class="container mt-5">
+
+<div class="card p-4 shadow">
+
+<h2 class="text-center text-primary">
+Passenger Details
+</h2>
+
+<br>
+
+<input type="text" id="name" class="form-control" placeholder="Passenger Name">
+
+<br>
+
+<input type="number" id="age" class="form-control" placeholder="Age">
+
+<br>
+
+<input type="text" id="mobile" class="form-control" placeholder="Mobile Number">
+
+<br>
+
+<select id="source" class="form-select">
+    <option>Select Source Station</option>
+</select>
+
+<br>
+
+<select id="destination" class="form-select">
+    <option>Select Destination Station</option>
+</select>
+
+<br>
+
+<input type="number" id="tickets" value="1" min="1" class="form-control">
+
+<br>
+
+<button class="btn btn-success w-100" onclick="goPayment()">
+Proceed to Payment
+</button>
+
+</div>
+
+</div>
+
+<script src="../js/station.js"></script>
+
+<script>
+function goPayment(){
+
+localStorage.setItem("name",document.getElementById("name").value);
+localStorage.setItem("age",document.getElementById("age").value);
+localStorage.setItem("mobile",document.getElementById("mobile").value);
+localStorage.setItem("source",document.getElementById("source").value);
+localStorage.setItem("destination",document.getElementById("destination").value);
+localStorage.setItem("tickets",document.getElementById("tickets").value);
+
+window.location.href="payment.html";
+
+}
+</script>
+
+</body>
+</html>

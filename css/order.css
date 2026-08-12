@@ -1,0 +1,484 @@
+/* =====================================
+   METRO BOOKING MACHINE
+   order.css FINAL
+===================================== */
+
+
+/* Large Screen */
+
+@media(max-width:1200px){
+
+.container{
+
+    max-width:95%;
+
+}
+
+
+#welcomeScreen h1{
+
+    font-size:38px;
+
+}
+
+}
+
+
+
+
+
+/* Laptop */
+
+@media(max-width:992px){
+
+
+.navbar-brand{
+
+    font-size:22px;
+
+}
+
+
+.card{
+
+    border-radius:18px;
+
+}
+
+
+#welcomeScreen{
+
+    padding:40px;
+
+}
+
+
+}
+
+
+
+
+
+
+/* Tablet */
+
+@media(max-width:768px){
+
+
+.navbar .container{
+
+
+    flex-direction:column;
+
+    gap:10px;
+
+
+}
+
+
+
+#welcomeScreen h1{
+
+
+    font-size:30px;
+
+
+}
+
+
+
+.form-control,
+.form-select{
+
+
+    margin-bottom:12px;
+
+
+}
+
+
+
+.btn{
+
+
+    width:100%;
+
+
+}
+
+
+
+table{
+
+
+    font-size:14px;
+
+
+}
+
+
+
+}
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:576px){
+
+
+.container{
+
+
+    padding:10px;
+
+
+}
+
+
+
+.card{
+
+
+    padding:18px !important;
+
+
+}
+
+
+
+.navbar-brand{
+
+
+    font-size:18px;
+
+    text-align:center;
+
+
+}
+
+
+
+#welcomeScreen{
+
+
+    height:400px;
+
+
+}
+
+
+
+#welcomeScreen h1{
+
+
+    font-size:24px;
+
+
+}
+
+
+
+#welcomeScreen p{
+
+
+    font-size:15px;
+
+
+}
+
+
+
+#fare{
+
+
+    font-size:30px;
+
+
+}
+
+
+
+#ticketDetails p{
+
+
+    font-size:15px;
+
+
+}
+
+
+
+table{
+
+
+    display:block;
+
+    overflow-x:auto;
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* Extra Small Mobile */
+
+
+@media(max-width:400px){
+
+
+#welcomeScreen h1{
+
+
+    font-size:20px;
+
+
+}
+
+
+
+.btn{
+
+
+    font-size:14px;
+
+
+}
+
+
+
+.form-control,
+.form-select{
+
+
+    font-size:14px;
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+/* Card Hover Animation */
+
+
+.card{
+
+
+    transition:.4s;
+
+
+}
+
+
+
+.card:hover{
+
+
+    transform:translateY(-5px);
+
+
+}
+
+
+
+
+
+
+/* QR Responsive */
+
+
+#qrcode img{
+
+
+    max-width:180px;
+
+    height:auto;
+
+
+}
+
+
+
+
+
+
+/* Progress Animation */
+
+
+.progress-bar{
+
+
+    animation:glow 2s infinite;
+
+
+}
+
+
+
+@keyframes glow{
+
+
+0%{
+
+box-shadow:0 0 5px #0d6efd;
+
+}
+
+
+
+50%{
+
+box-shadow:0 0 20px #00c6fb;
+
+
+}
+
+
+
+100%{
+
+box-shadow:0 0 5px #0d6efd;
+
+
+}
+
+
+}
+
+
+
+
+
+
+/* Ticket Animation */
+
+
+#ticketScreen{
+
+
+    animation:ticket .6s;
+
+
+}
+
+
+
+@keyframes ticket{
+
+
+from{
+
+
+opacity:0;
+
+transform:scale(.8);
+
+
+}
+
+
+
+to{
+
+
+opacity:1;
+
+transform:scale(1);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* Button Hover */
+
+
+.btn:hover{
+
+
+    box-shadow:
+
+    0 10px 20px rgba(0,0,0,.15);
+
+
+}
+
+
+
+
+
+
+
+/* Input Hover */
+
+
+.form-control:hover,
+.form-select:hover{
+
+
+    border-color:#005bea;
+
+
+}
+
+
+
+
+
+
+/* Scrollbar */
+
+
+::-webkit-scrollbar{
+
+
+    width:10px;
+
+
+}
+
+
+
+::-webkit-scrollbar-thumb{
+
+
+    background:#005bea;
+
+    border-radius:20px;
+
+
+}
+
+
+
+::-webkit-scrollbar-track{
+
+
+    background:#ddd;
+
+
+}
